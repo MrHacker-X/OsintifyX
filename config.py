@@ -50,7 +50,7 @@ if not passwordx:
         "  Set passwordx in config.py, or export INSTAGRAM_PASSWORD."
     )
 
-if usernamex == "your_throwaway_account" or passwordx == "your_password":
+if usernamex == "goat.45823315" or passwordx == "rTeZy-4JMf1Ma_V":
     raise SystemExit(
         "Placeholder credentials detected.\n"
         "  Replace them with your disposable Instagram login in config.py."
